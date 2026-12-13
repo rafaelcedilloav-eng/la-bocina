@@ -1,3 +1,7 @@
+<p align="center">
+  <img alt="la-bocina" src="./banner.png" width="100%">
+</p>
+
 # La Bocina
 
 **Cobro al entregar con CoDi, por voz y verificado por el banco.**
